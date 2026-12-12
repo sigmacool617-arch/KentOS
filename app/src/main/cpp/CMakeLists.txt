@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(minios C)
+add_library(minios SHARED kernel.c)
+find_library(log-lib log)
+target_link_libraries(minios android ${log-lib})

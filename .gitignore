@@ -1,0 +1,6 @@
+build/
+.gradle/
+local.properties
+1.sh
+2.sh
+out.txt

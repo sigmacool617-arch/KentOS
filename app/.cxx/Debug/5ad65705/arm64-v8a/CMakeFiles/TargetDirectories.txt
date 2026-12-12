@@ -1,0 +1,3 @@
+/workspaces/KentOS/app/.cxx/Debug/5ad65705/arm64-v8a/CMakeFiles/minios.dir
+/workspaces/KentOS/app/.cxx/Debug/5ad65705/arm64-v8a/CMakeFiles/edit_cache.dir
+/workspaces/KentOS/app/.cxx/Debug/5ad65705/arm64-v8a/CMakeFiles/rebuild_cache.dir

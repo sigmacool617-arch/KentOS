@@ -1,0 +1,3 @@
+# ninja log v5
+0	306	1797094967448643980	CMakeFiles/minios.dir/kernel.c.o	39b2957e72963dc2
+306	360	1797094967497643978	/workspaces/KentOS/app/build/intermediates/cxx/Debug/5ad65705/obj/arm64-v8a/libminios.so	7a8c7f272266a170
